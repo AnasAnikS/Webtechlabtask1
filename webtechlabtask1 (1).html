@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Job Application Form</title>
+</head>
+<body>
+
+    <h1>Online Job Application Form</h1>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname"
+                   placeholder="Enter your full name" required>
+            <br><br>
+
+            <label for="nid">National ID Number:</label><br>
+            <input type="text" id="nid" name="nid"
+                   placeholder="Enter your NID number" required>
+            <br><br>
+
+
+
+            
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter your phone number" required>
+            <br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob" required>
+            <br><br>
+
+            <label>Gender:</label><br>
+
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Job Information</legend>
+
+            <label for="position">Position Applied For:</label><br>
+            <select id="position" name="position" required>
+                <option value="Software Developer" selected>
+                    Software Developer
+                </option>
+                <option value="Web Designer">Web Designer</option>
+                <option value="Network Engineer">Network Engineer</option>
+                <option value="Database Administrator">
+                    Database Administrator
+                </option>
+                <option value="IT Support Officer">
+                    IT Support Officer
+                </option>
+            </select>
+
+            <br><br>
+
+            <label for="experience">Experience Level:</label><br>
+            <select id="experience" name="experience" required>
+                <option value="Fresher">Fresher</option>
+                <option value="1-2 Years">1–2 Years</option>
+                <option value="3-5 Years">3–5 Years</option>
+                <option value="More Than 5 Years">
+                    More Than 5 Years
+                </option>
+            </select>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Skills</legend>
+
+            <label>Select Technical Skills:</label><br>
+
+            <input type="checkbox" id="html" name="skills" value="HTML">
+            <label for="html">HTML</label><br>
+
+            <input type="checkbox" id="css" name="skills" value="CSS">
+            <label for="css">CSS</label><br>
+
+            <input type="checkbox" id="javascript" name="skills" value="JavaScript">
+            <label for="javascript">JavaScript</label><br>
+
+            <input type="checkbox" id="python" name="skills" value="Python">
+            <label for="python">Python</label><br>
+
+            <input type="checkbox" id="sql" name="skills" value="SQL">
+            <label for="sql">SQL</label>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Educational Information</legend>
+
+            <label for="qualification">Highest Qualification:</label><br>
+            <input type="text" id="qualification" name="qualification"
+                   placeholder="Enter qualification" required>
+            <br><br>
+
+            <label for="university">University/College Name:</label><br>
+            <input type="text" id="university" name="university"
+                   placeholder="Enter institution name" required>
+            <br><br>
+
+            <label for="graduationyear">Graduation Year:</label><br>
+            <input type="number" id="graduationyear" name="graduationyear"
+                   placeholder="Enter graduation year" required>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            <label for="resume">Upload Resume/CV:</label><br>
+            <input type="file" id="resume" name="resume" required>
+            <br><br>
+
+           <label for="Cover Latter">Upload Cover Latter:</label><br>
+            <input type="file" id="Cover Latter" name="Cover Latter" required>
+            <br><br>
+            <br><br>
+
+            <label for="address">Current Address:</label><br>
+            <textarea id="address"
+                      name="address"
+                      rows="2"
+                      cols="30"
+                      placeholder="Enter your current address"
+                      required></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"d61ace1a7a5c47e3831d343de077b36a","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
